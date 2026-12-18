@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "תוסף לפורום לתורה",
+  "description": "Helpful features for פורום לתורה",
+  "version": "1.0",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://tora-forum.co.il/*", "*://*.tora-forum.co.il/*"],
+      "css": ["z''l.css"],
+      "js": ["auto-copy.js", "Split-Alerts.js"],
+      "run_at": "document_end"
+    }
+  ]
+}

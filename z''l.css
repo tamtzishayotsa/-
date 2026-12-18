@@ -1,0 +1,3 @@
+.message-userDetails .message-name a.username[data-user-id="9894"]::after {
+  content: ' ז"ל';
+}
